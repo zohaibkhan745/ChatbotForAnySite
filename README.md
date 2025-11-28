@@ -328,7 +328,7 @@ If you encounter any issues or have questions:
 
 - Open an [issue](https://github.com/yourusername/website-chatbot-generator/issues)
 - Check the [documentation](docs/)
-- Contact: your-email@example.com
+- Contact: u2023787@giki.edu.pk
 
 ## 🗺️ Roadmap
 
